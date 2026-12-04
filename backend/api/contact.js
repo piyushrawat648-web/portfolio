@@ -1,6 +1,6 @@
 import contactHandler from '../contact.js';
 
-const allowedOrigins = (process.env.CORS_ORIGIN || 'http://localhost:5173')
+const allowedOrigins = 'https://portfolio-ten-opal-39.vercel.app'
   .split(',')
   .map((origin) => origin.trim())
   .filter(Boolean);
