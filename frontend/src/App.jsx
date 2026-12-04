@@ -36,7 +36,7 @@ const projects = [
       'Live Tracking',
       'Razorpay',
     ],
-    metric: '31',
+    metric: '31+',
     metricLabel: 'REST APIs',
     accent: 'orange',
     liveUrl: 'https://project18-phi.vercel.app',
@@ -50,7 +50,7 @@ const projects = [
     description:
       'Recruiter and student workspaces with job management, application workflows and real-time Socket.IO chat.',
     tags: ['React', 'Express','MongoDb','Node js','Real Time Chat','REST APIS','Socket.IO', 'JWT'],
-    metric: '18',
+    metric: '18+',
     metricLabel: 'REST APIs',
     accent: 'blue',
     liveUrl: 'https://project-frontend-self.vercel.app',
