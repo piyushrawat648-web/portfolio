@@ -161,10 +161,13 @@ function App() {
       const result = await response.json();
       if (!response.ok) throw new Error(result.error || 'Unable to send your message.');
       setStatus('sent');
-      setForm({ name: '', email: '', message: '' });
+      
     } catch (error) {
       setStatus('error');
       setErrorMessage(error.message || 'Unable to send your message. Please try again.');
+    }
+    finally{
+      setForm({ name: '', email: '', message: '' });
     }
   };
 
