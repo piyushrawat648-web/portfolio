@@ -295,7 +295,7 @@ function App() {
                     <i /><i /><i />
                     <span>
                       {project.accent === 'orange'
-                        ? 'Vingo · Customer onboarding'
+                        ? 'Vingo · Account signup'
                         : project.accent === 'blue'
                           ? 'JobPortal · Find your next role'
                           : 'Exam Notes AI · Study assistant'}
@@ -305,7 +305,7 @@ function App() {
                     <img
                       className="project-screenshot"
                       src="/images/food-delivery-signup.png"
-                      alt="Vingo food delivery account sign-up screen"
+                      alt="Vingo food delivery account signup screen"
                     />
                   )}
                   {project.accent === 'blue' && (
